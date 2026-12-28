@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101116;
+  color: white;
+  direction: rtl;
+}
+
+header {
+  background: #191a21;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e32636;
+}
+
+header h2 {
+  color: #ed2939;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 20px;
+  background: linear-gradient(135deg, #29202a, #11131a);
+}
+
+.hero h1 {
+  font-size: 32px;
+  color: #ff3548;
+}
+
+.match, .booking {
+  background: #1c1e27;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #343642;
+}
+
+.match h2, .booking h2 {
+  color: #ff4658;
+  text-align: center;
+}
+
+.teams {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.teams span {
+  font-size: 45px;
+}
+
+.teams strong {
+  color: #ff4658;
+  font-size: 25px;
+}
+
+.booking label {
+  display: block;
+  margin: 18px 0 8px;
+}
+
+.booking input, .booking select {
+  width: 100%;
+  padding: 14px;
+  background: #101116;
+  color: white;
+  border: 1px solid #444653;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.booking h3 {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.booking button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #e32636;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 25px;
+  }
+  .match, .booking {
+    margin: 15px;
+  }
+}
